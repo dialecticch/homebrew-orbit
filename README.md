@@ -7,7 +7,7 @@ that gives AI agents governed access to a Gnosis Safe running a
 This repository contains **no source** — only the Homebrew formulas and the
 release artifacts they point at.
 
-## For testers
+## Getting started
 
 1. **Install** the read-write build with the two commands under
    [Install](#install) below. Already installed? Update instead:
@@ -30,7 +30,7 @@ release artifacts they point at.
 4. **Start.** Open Claude Code and say "Set up Dialectic Orbit". The agent
    walks you through the rest and asks before anything costs money.
 
-Report issues in the internal channel you were invited from, with the steps,
+Report issues in the source repository, with the steps,
 a screenshot and the output of `orbit-mcp --version`. Never share keys, seed
 phrases or Safe owner keys; nobody will ask for them.
 
