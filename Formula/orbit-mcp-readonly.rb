@@ -12,8 +12,8 @@ class OrbitMcpReadonly < Formula
   # conditional leaves the formula with no url when it cannot be evaluated, and
   # `brew tap` rejects the formula. A conditional may narrow or override what is
   # served but must never be the only place a url is declared.
-  url "https://github.com/dialecticch/homebrew-orbit/releases/download/v0.1.20/orbit-mcp-readonly-aarch64-apple-darwin.tar.xz"
-  sha256 "b7da733243eef8a3961e9cbd0cbddfa0e2aa96b31f78aa9e0ac41efd9719655b" # sync-tap.sh # sync-tap.sh
+  url "https://github.com/dialecticch/homebrew-orbit/releases/download/v0.1.21/orbit-mcp-readonly-aarch64-apple-darwin.tar.xz"
+  sha256 "65f68971821d6aa7ea77d37a77f4399ef498e0062b5e6958c390301127bf8cf8" # sync-tap.sh # sync-tap.sh
   license "BUSL-1.1"
 
   # The x86_64 Linux release assets are not referenced here; supporting them
